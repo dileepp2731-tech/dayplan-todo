@@ -65,9 +65,9 @@ export function App() {
   const [editStart, setEditStart] = useState('');
   const [editEnd, setEditEnd] = useState('');
 
-  // Image export modal & collapsible calendar
+  // Image export modal & collapsible calendar (closed on start)
   const [saveModalOpen, setSaveModalOpen] = useState(false);
-  const [calendarOpen, setCalendarOpen] = useState(true);
+  const [calendarOpen, setCalendarOpen] = useState(false);
 
   // Persist tasks automatically
   useEffect(() => {
