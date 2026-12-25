@@ -4,7 +4,6 @@ import {
   Check,
   ChevronLeft,
   ChevronRight,
-  Clock,
   Download,
   Moon,
   Pencil,
@@ -207,9 +206,11 @@ export function App() {
       <header className="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-brand-600 text-sm font-bold text-white shadow-sm">
-              <Clock className="h-4 w-4" />
-            </div>
+            <img
+              src="/favicon.svg"
+              alt="DayPlan logo"
+              className="h-8 w-8 rounded-xl shadow-sm"
+            />
             <span className="text-base font-bold tracking-tight text-slate-900 dark:text-white">
               DayPlan
             </span>
